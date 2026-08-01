@@ -12,9 +12,9 @@ from langchain_core.messages import (
 
 load_dotenv()
 
-# -------------------------
+
 # Sidebar
-# -------------------------
+
 
 st.set_page_config(
     page_title="AISage",
@@ -57,9 +57,9 @@ st.sidebar.write("• Mistral AI")
 
 st.sidebar.write("• Streamlit")
 
-# -------------------------
+
 # Personality
-# -------------------------
+
 
 if personality == "Friendly":
 
@@ -82,9 +82,9 @@ else:
         "Explain concepts in a disciplined and educational way."
     )
 
-# -------------------------
+
 # Model
-# -------------------------
+
 
 model = ChatMistralAI(
 
@@ -94,9 +94,9 @@ model = ChatMistralAI(
 
 )
 
-# -------------------------
+
 # Chat Initialization
-# -------------------------
+
 
 if clear or "messages" not in st.session_state:
 
@@ -106,17 +106,17 @@ if clear or "messages" not in st.session_state:
 
     ]
 
-# -------------------------
+
 # Title
-# -------------------------
+
 
 st.title("🤖 AISage")
 
 st.caption("Your Intelligent AI Assistant")
 
-# -------------------------
+
 # Display Messages
-# -------------------------
+
 
 for message in st.session_state.messages:
 
@@ -132,9 +132,9 @@ for message in st.session_state.messages:
 
             st.markdown(message.content)
 
-# -------------------------
+
 # Input
-# -------------------------
+
 
 prompt = st.chat_input("Ask me anything...")
 
